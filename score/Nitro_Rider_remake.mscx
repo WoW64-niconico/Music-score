@@ -10058,8 +10058,11 @@
           <Chord>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>73</pitch>
-              <tpc>9</tpc>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                </Accidental>
+              <pitch>74</pitch>
+              <tpc>16</tpc>
               </Note>
             <Note>
               <pitch>77</pitch>
@@ -10083,8 +10086,8 @@
               <subtype>articStaccatoAbove</subtype>
               </Articulation>
             <Note>
-              <pitch>73</pitch>
-              <tpc>9</tpc>
+              <pitch>74</pitch>
+              <tpc>16</tpc>
               </Note>
             <Note>
               <pitch>77</pitch>
@@ -10098,8 +10101,8 @@
               <tpc>12</tpc>
               </Note>
             <Note>
-              <pitch>73</pitch>
-              <tpc>9</tpc>
+              <pitch>74</pitch>
+              <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
@@ -10181,12 +10184,15 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>68</pitch>
-              <tpc>10</tpc>
+              <pitch>70</pitch>
+              <tpc>12</tpc>
               </Note>
             <Note>
-              <pitch>73</pitch>
-              <tpc>9</tpc>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                </Accidental>
+              <pitch>74</pitch>
+              <tpc>16</tpc>
               </Note>
             </Chord>
           <Chord>
