@@ -1043,7 +1043,7 @@
         <height>10</height>
         <Text>
           <style>Title</style>
-          <text>Nitro Rider</text>
+          <text><font face="x14y20pxScoreDozer"></font>Nitro Rider</text>
           </Text>
         <Text>
           <style>Composer</style>
@@ -1501,8 +1501,8 @@
           <Chord>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>63</pitch>
+              <tpc>11</tpc>
               </Note>
             <Note>
               <pitch>66</pitch>
@@ -1517,8 +1517,8 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>66</pitch>
-              <tpc>8</tpc>
+              <pitch>63</pitch>
+              <tpc>11</tpc>
               </Note>
             <Note>
               <Accidental>
@@ -1546,8 +1546,8 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>65</pitch>
-              <tpc>13</tpc>
+              <pitch>61</pitch>
+              <tpc>9</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -1594,8 +1594,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>65</pitch>
-              <tpc>13</tpc>
+              <pitch>61</pitch>
+              <tpc>9</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -1634,8 +1634,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>65</pitch>
-              <tpc>13</tpc>
+              <pitch>61</pitch>
+              <tpc>9</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -1690,8 +1690,11 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                </Accidental>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
               </Note>
             <Note>
               <pitch>65</pitch>
@@ -1734,8 +1737,8 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
               </Note>
             <Note>
               <pitch>65</pitch>
@@ -1785,8 +1788,8 @@
           <Chord>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>58</pitch>
-              <tpc>12</tpc>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
               </Note>
             <Note>
               <pitch>63</pitch>
@@ -1801,8 +1804,11 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>63</pitch>
-              <tpc>11</tpc>
+              <Accidental>
+                <subtype>accidentalFlat</subtype>
+                </Accidental>
+              <pitch>59</pitch>
+              <tpc>7</tpc>
               </Note>
             <Note>
               <Bend>
@@ -1818,8 +1824,8 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>58</pitch>
+              <tpc>12</tpc>
               </Note>
             <Note>
               <pitch>65</pitch>
@@ -1839,8 +1845,8 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>58</pitch>
-              <tpc>12</tpc>
+              <pitch>53</pitch>
+              <tpc>13</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -1872,8 +1878,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>58</pitch>
-              <tpc>12</tpc>
+              <pitch>53</pitch>
+              <tpc>13</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -1960,8 +1966,8 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -2008,8 +2014,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -2051,8 +2057,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -2081,24 +2087,27 @@
               <Accidental>
                 <subtype>accidentalNatural</subtype>
                 </Accidental>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
-              </Note>
-            <Note>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <durationType>eighth</durationType>
-            <Note>
-              <Accidental>
-                <subtype>accidentalNatural</subtype>
-                </Accidental>
               <pitch>52</pitch>
               <tpc>18</tpc>
               </Note>
             <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              </Note>
+            </Chord>
+          <Chord>
+            <durationType>eighth</durationType>
+            <Note>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                </Accidental>
+              <pitch>50</pitch>
+              <tpc>16</tpc>
+              </Note>
+            <Note>
+              <Accidental>
+                <subtype>accidentalNatural</subtype>
+                </Accidental>
               <pitch>55</pitch>
               <tpc>15</tpc>
               </Note>
@@ -2106,8 +2115,8 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
               </Note>
             <Note>
               <pitch>60</pitch>
@@ -2117,8 +2126,8 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
+              <pitch>55</pitch>
+              <tpc>15</tpc>
               </Note>
             <Note>
               <Accidental>
@@ -2131,8 +2140,8 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
+              <pitch>52</pitch>
+              <tpc>18</tpc>
               </Note>
             <Note>
               <pitch>60</pitch>
@@ -2142,8 +2151,8 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>64</pitch>
-              <tpc>18</tpc>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
               </Note>
             <Note>
               <Accidental>
@@ -2156,8 +2165,8 @@
           <Chord>
             <durationType>eighth</durationType>
             <Note>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
+              <pitch>58</pitch>
+              <tpc>12</tpc>
               </Note>
             <Note>
               <pitch>60</pitch>
@@ -13297,8 +13306,8 @@
           <Chord>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>48</pitch>
-              <tpc>14</tpc>
+              <pitch>51</pitch>
+              <tpc>11</tpc>
               </Note>
             <Note>
               <pitch>53</pitch>
@@ -13464,8 +13473,8 @@
           <Chord>
             <durationType>quarter</durationType>
             <Note>
-              <pitch>48</pitch>
-              <tpc>14</tpc>
+              <pitch>51</pitch>
+              <tpc>11</tpc>
               </Note>
             <Note>
               <pitch>53</pitch>
