@@ -3139,13 +3139,16 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
+              <Accidental>
+                <subtype>accidentalFlat</subtype>
+                </Accidental>
               <Bend>
                 <point time="0" pitch="0" vibrato="0"/>
                 <point time="15" pitch="100" vibrato="0"/>
                 <point time="60" pitch="100" vibrato="0"/>
                 </Bend>
-              <pitch>63</pitch>
-              <tpc>11</tpc>
+              <pitch>59</pitch>
+              <tpc>7</tpc>
               </Note>
             <Note>
               <Accidental>
@@ -3159,9 +3162,6 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
-              <Accidental>
-                <subtype>accidentalFlat</subtype>
-                </Accidental>
               <Spanner type="Tie">
                 <Tie>
                   </Tie>
@@ -3171,8 +3171,8 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -3219,8 +3219,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -3259,8 +3259,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -4340,13 +4340,16 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
+              <Accidental>
+                <subtype>accidentalFlat</subtype>
+                </Accidental>
               <Bend>
                 <point time="0" pitch="0" vibrato="0"/>
                 <point time="15" pitch="100" vibrato="0"/>
                 <point time="60" pitch="100" vibrato="0"/>
                 </Bend>
-              <pitch>63</pitch>
-              <tpc>11</tpc>
+              <pitch>59</pitch>
+              <tpc>7</tpc>
               </Note>
             <Note>
               <Accidental>
@@ -4360,9 +4363,6 @@
             <dots>1</dots>
             <durationType>quarter</durationType>
             <Note>
-              <Accidental>
-                <subtype>accidentalFlat</subtype>
-                </Accidental>
               <Spanner type="Tie">
                 <Tie>
                   </Tie>
@@ -4372,8 +4372,8 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -4420,8 +4420,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
@@ -4460,8 +4460,8 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>61</pitch>
-              <tpc>9</tpc>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
               </Note>
             <Note>
               <Spanner type="Tie">
